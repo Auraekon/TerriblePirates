@@ -54,7 +54,7 @@ Ravager Pod,tp_ravager_medium,0,,150,1200,,220,,20,20,10,80,,,HIGH_EXPLOSIVE,0,,
 ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 Heavy EMP Torpedo (Deprecated),tp_heavy_emp_torpedo_medium,0,,150,1200,,1140,2500,20,20,99,6,,,ENERGY,500,,0.15,4.75,1,,0,0,0,0,,340,340,5.91,700,,,"USE_LESS_VS_SHIELDS,SYSTEM",,,,,Torpedo,Medium,None,,,"This weapon's torpedoes launch at their maximum velocity. 
 Hits to hull or armor cause 1 arc with full damage and 7 other arcs with one tenth damage each to chain into the weapons and engines of the hit ship.",,,,,,
-Blackout Torpedo Pod,tp_blackout_pod,0,,150,1200,,1140,2500,20,20,10,6,,,ENERGY,500,,0.15,14.25,1,,0,0,0,0,,340,340,5.91,700,,,"STRIKE,USE_LESS_VS_SHIELDS",,,,,Torpedo,Medium,None,,,"This weapon's torpedoes launch at their maximum velocity. 
+Typhoon Blackout Torpedo Launcher,tp_blackout_pod,0,,150,1200,,1140,2500,20,20,10,6,,,ENERGY,500,,0.15,14.25,1,,0,0,0,0,,340,340,5.91,700,,,"STRIKE,USE_LESS_VS_SHIELDS",,,,,Torpedo,Medium,None,,,"This weapon's torpedoes launch at their maximum velocity. 
 Hits to hull or armor cause 1 arc with full damage and 7 other arcs with one tenth damage each to chain into the weapons and engines of the hit ship.",,,,,,
 Blackout Torpedo,tp_blackout_torpedo,0,,150,1200,,1140,2500,20,20,2,1,,,ENERGY,500,,0.15,5,1,,0,0,0,0,,340,340,5.91,700,,,"STRIKE,USE_LESS_VS_SHIELDS",,,,,Torpedo,Medium,None,,,"This weapon's torpedoes launch at their maximum velocity. 
 Hits to hull or armor cause 1 arc with full damage and 7 other arcs with one tenth damage each to chain into the weapons and engines of the hit ship.",,,,,,
