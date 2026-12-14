@@ -1,0 +1,84 @@
+{
+	"id":"tp_daisycutter_torpedo",
+	"specClass":"missile",
+	"missileType":"ROCKET",
+	#"onHitEffect":"tp_data.scripts.weapons.proj.HeavyEMPArcEffect",
+	"sprite":"graphics/tp/missiles/tp_daisycutter_torpedo.png",
+	"size":[8,22],
+	"center":[4,11],
+	"collisionRadius":16,
+	"glowColor":[255,255,255,255],
+	"collisionClass":"MISSILE_NO_FF",
+	"explosionColor":[211,148,0,255],  # purely visual, will get a white additively blended core on top of this color
+	"explosionRadius":150, # purely visual
+	"explosionSpec":{"duration":0.12f,
+						"radius":207,
+						"coreRadius":103, # full damage within core radius
+						"collisionClass":PROJECTILE_FF,
+						"collisionClassByFighter":PROJECTILE_FIGHTER,
+						"particleSizeMin":3.0,
+						"particleSizeRange":3.0,
+						"particleDuration":1,
+						"particleCount":50,
+						"particleColor":[255,155,0,255],
+						"explosionColor":[255,120,0,255],
+						"useDetailedExplosion":true,
+						"useDetailedExplosionColobrAlpha":true,
+						"detailedExplosionRadius":138,
+						"detailedExplosionFlashRadius":345,
+						"detailedExplosionFlashDuration":0.5,
+						"detailedExplosionFlashColorFringe":[255,16,0,120],
+						"detailedExplosionFlashColorCore":[255,255,255,255],
+						"sound":"tp_mining_charge_explosion"
+	},
+	"armingTime":0.5,
+	"engineSpec":{"turnAcc":500,
+				  "turnRate":75,
+				  "acc":1500,
+				  "dec":300},
+	"engineSlots":[{"id":"ES1",
+					"loc":[-11, 0],
+				    #"style":"TORPEDO_ATROPOS",
+				    "style":"CUSTOM",
+					"styleSpec":{
+						"mode":"QUAD_STRIP", # PARTICLES or QUAD_STRIP, determines which params are used
+						"engineColor":[255,72,0,255],
+						"glowSizeMult":1.2,
+						#"glowAlternateColor":[255,68,34,150],
+						"contrailDuration":4,
+						"contrailWidthMult":0.8,
+						"contrailWidthAddedFractionAtEnd":-0.4f,  # can be negative. makes trail spread out/narrow at the end
+						"contrailMinSeg":5, # min segment length, in pixels
+						"contrailMaxSpeedMult":.0f,
+						"contrailAngularVelocityMult":1f,
+						"contrailSpawnDistMult":.5, # how far away from engine it starts
+						"contrailColor":[157,115,98,45],
+						"type":"SMOKE" # GLOW or SMOKE; additive or regular blend mode
+					},
+				    "width":11.22,
+				    "length":101,
+				    "angle":180.0},
+					{"id":"ES2",
+					"loc":[-11, 0],
+				    #"style":"TORPEDO_ATROPOS",
+				    "style":"CUSTOM",
+					"styleSpec":{
+						"mode":"QUAD_STRIP", # PARTICLES or QUAD_STRIP, determines which params are used
+						"engineColor":[255,72,0,255],
+						"glowSizeMult":0.2,
+						#"glowAlternateColor":[255,68,34,150],
+						"contrailDuration":4,
+						"contrailWidthMult":0.8,
+						"contrailWidthAddedFractionAtEnd":-0.4f,  # can be negative. makes trail spread out/narrow at the end
+						"contrailMinSeg":5, # min segment length, in pixels
+						"contrailMaxSpeedMult":.0f,
+						"contrailAngularVelocityMult":1f,
+						"contrailSpawnDistMult":.5, # how far away from engine it starts
+						"contrailColor":[157,115,98,45],
+						"type":"SMOKE" # GLOW or SMOKE; additive or regular blend mode
+					},
+				    "width":3.72,
+				    "length":65,
+				    "angle":180.0},
+					]
+}

@@ -4,3 +4,13 @@ tp_chaser_srm_trail2,tp_chaser_srm,tp_trail_spatter,10,0,0,2,30,120,"[200,200,25
 tp_chaser_srm_trail3,tp_chaser_srm,tp_trail_spatter,10,0,0,2,30,140,"[200,200,255]","[200,200,255]",1,200,20,TRUE,0,0,0,TRUE,FALSE,TRUE,20,20,0,0,0,0,false,false
 tp_chaser_srm_trail4,tp_chaser_srm,tp_trail_spatter,10,0,0,2,30,160,"[200,200,255]","[200,200,255]",1,200,20,TRUE,0,0,0,TRUE,FALSE,TRUE,20,20,0,0,0,0,false,false
 tp_chaser_srm_trail,tp_chaser_srm,tp_trail_zappy,30,0.0,0,1,10,5,"[220,220,255]","[220,220,255]",0.7,300,0,true,-10,20,0,TRUE,FALSE,TRUE,20,20,0.5,0,30,0,true,false
+tp_shorthammer_torp_trail,tp_shorthammer_torp,tp_trail_spatter,10,0,0,1,20,80,"[193,77,0]","[96,0,0]",1,200,20,TRUE,0,0,0,TRUE,FALSE,TRUE,20,20,0,0,0,0,false,false
+tp_shorthammer_torp_trail2,tp_shorthammer_torp,tp_trail_spatter,10,0,0,1,10,40,"[193,77,0]","[96,0,0]",1,200,20,TRUE,0,0,0,TRUE,FALSE,TRUE,20,20,0,0,0,0,false,false
+tp_heavy_emp_torpedo_trail,tp_heavy_emp_torpedo,tp_trail_contrail,30,0.0,0,3,10,30,"[111,193,255]","[10,10,255]",0.5,128,0,true,-10,20,0,TRUE,FALSE,TRUE,20,20,0.5,0,30,0,true,false
+tp_heavy_emp_torpedo_trail2,tp_heavy_emp_torpedo,tp_trail_spatter,10,0,0,2,30,120,"[200,200,255]","[200,200,255]",1,200,20,TRUE,0,0,0,TRUE,FALSE,TRUE,20,20,0,0,0,0,false,false
+tp_heavy_emp_torpedo_trail3,tp_heavy_emp_torpedo,tp_trail_spatter,10,0,0,2,30,140,"[200,200,255]","[200,200,255]",1,200,20,TRUE,0,0,0,TRUE,FALSE,TRUE,20,20,0,0,0,0,false,false
+tp_heavy_emp_torpedo_trail4,tp_heavy_emp_torpedo,tp_trail_spatter,10,0,0,2,30,160,"[200,200,255]","[200,200,255]",1,200,20,TRUE,0,0,0,TRUE,FALSE,TRUE,20,20,0,0,0,0,false,false
+tp_heavy_emp_torpedo_trail,tp_heavy_emp_torpedo,tp_trail_zappy,30,0.0,0,1,10,5,"[111,193,255]","[111,193,255]",0.7,300,0,true,-10,20,0,TRUE,FALSE,TRUE,20,20,0.5,0,30,0,true,false
+tp_daisycutter_torpedo_trail,tp_daisycutter_torpedo,tp_trail_spatter,10,0,0,1,20,85,"[255,108,15]","[96,0,0]",0.5,200,20,TRUE,0,0,0,TRUE,FALSE,TRUE,20,20,0,0,0,0,false,false
+tp_daisycutter_torpedo_trail2,tp_daisycutter_torpedo,tp_trail_spatter,10,0,0,1,10,40,"[255,108,15]","[96,0,0]",0.66,200,20,TRUE,0,0,0,TRUE,FALSE,TRUE,20,20,0,0,0,0,false,false
+tp_daisycutter_torpedo_trail3,tp_daisycutter_torpedo,tp_trail_spatter,10,0,0,1,10,40,"[255,108,15]","[96,0,0]",1,200,20,TRUE,0,0,0,TRUE,FALSE,TRUE,20,20,0,0,0,0,false,false

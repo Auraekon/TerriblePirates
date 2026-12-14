@@ -4,12 +4,12 @@
 	#"everyFrameEffect":"com.fs.starfarer.api.impl.combat.threat.VoidblasterEffect",
 	"type":"MISSILE",
 	"size":"LARGE",
-	"turretSprite":"graphics/tp/weapons/launchers/tp_large_missile_autoloader_turret_base.png",
-	"hardpointSprite":"graphics/tp/weapons/launchers/tp_large_missile_autoloader_hardpoint_base.png",	
-	"hardpointOffsets":[16, -9, 16, -3, 16, 3, 16, 9],
-	"turretOffsets":[8, -9, 8, -3, 8, 3, 8, 9],
-	"hardpointAngleOffsets":[0, 0, 0, 0],
-	"turretAngleOffsets":[0, 0, 0, 0],
+	"turretSprite":"graphics/tp/weapons/launchers/tp_microtorp_machinegun_large_turret_base.png",
+	"hardpointSprite":"graphics/tp/weapons/launchers/tp_microtorp_machinegun_large_hardpoint_base.png",	
+	"hardpointOffsets":[8, -3, 8, 3],
+	"turretOffsets":[6, -3, 6, 3],
+	"hardpointAngleOffsets":[0, 0],
+	"turretAngleOffsets":[0, 0],
 	"barrelMode":"ALTERNATING",
 	"animationType":"SMOKE",
 	"renderHints":[RENDER_LOADED_MISSILES],
@@ -24,6 +24,8 @@
 				 "blowbackLength":22.0,
 				 "blowbackSpread":15.0,
 				 "particleColor":[100,100,100,200]},					 
-	"projectileSpecId":"tp_microhammer",
-	"fireSoundTwo":"hammer_fire",
+	"projectileSpecId":"tp_shorthammer_torp",
+	"fireSoundTwo":"breach_fire"
 }
+
+

@@ -9,7 +9,7 @@
 	"center":[3,11],
 	"collisionRadius":12,
 	"collisionClass":"MISSILE_FF",
-	"explosionColor":[148,0,211,255],  # purely visual, will get a white additively blended core on top of this color
+	"explosionColor":[211,148,0,255],  # purely visual, will get a white additively blended core on top of this color
 	"explosionRadius":150, # purely visual
 	"flameoutTime":0.1, # total time from flameout to full fadeout
 	"fadeTime":0.1, # fadeout duration

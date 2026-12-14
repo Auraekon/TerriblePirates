@@ -3,10 +3,11 @@
 	"specClass":"missile",
 	"missileType":"ROCKET",
 	"onHitEffect":"tp_data.scripts.weapons.proj.HeavyEMPArcEffect",
-	"sprite":"graphics/tp/missiles/tp_blackout_torpedo.png",
-	"size":[14,26],	
-	"center":[7,13],
-	"collisionRadius":14,
+	"sprite":"graphics/tp/missiles/tp_blackout_torpedo2.png",
+	"size":[10,24],	
+	"center":[5,12],
+	"collisionRadius":16,
+	"glowColor":[255,255,255,255],
 	"collisionClass":"MISSILE_NO_FF",
 	"explosionColor":[114,244,255,255],  # purely visual, will get a white additively blended core on top of this color
 	"explosionRadius":80, # purely visual
@@ -26,13 +27,13 @@
 				  "acc":1500,
 				  "dec":300},
 	"engineSlots":[{"id":"ES1",
-					"loc":[-7, 0],
+					"loc":[-10, 0],
 				    #"style":"TORPEDO_ATROPOS",
 				    "style":"CUSTOM",
 					"styleSpec":{
 						"mode":"QUAD_STRIP", # PARTICLES or QUAD_STRIP, determines which params are used
 						"engineColor":[69,136,254,255],
-						"glowSizeMult":1.1,
+						"glowSizeMult":0.9,
 						"glowAlternateColor":[144,255,230,150],
 						"contrailDuration":4,
 						"contrailWidthMult":0.8,
@@ -44,7 +45,7 @@
 						"contrailColor":[115,217,225,45],
 						"type":"SMOKE" # GLOW or SMOKE; additive or regular blend mode
 					},
-				    "width":15.87,
+				    "width":9.5,
 				    "length":30,
 				    "angle":180.0}]
 }
