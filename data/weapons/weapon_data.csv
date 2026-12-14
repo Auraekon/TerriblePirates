@@ -66,7 +66,7 @@ Chaser Interceptor (Deprecated),tp_chaser,0,,400,1600,,320,150,15,50,99,,,,ENERG
 Sting MRM Launcher,tp_sting,0,,400,1600,,320,150,15,50,7,,,,ENERGY,240,,0,5,1,0.27,0,0,0,0,,740,50,6,150,,,"DO_NOT_AIM, DO_NOT_CONSERVE",,,High Tech,,Anti Small Craft,Very Fast,Excellent,,,"Deals %s damage to shields, despite not being a beam weapon.",soft flux,,,,,
 Guardian PD Missile,tp_guardian_pd,0,,400,1600,,150,150,15,50,5,,,,FRAGMENTATION,240,,0,5,20,0.05,0,0,0,0,,740,50,6,150,,,"DO_NOT_AIM, PD",,,High Tech,,Anti Small Craft,Very Fast,Excellent,,,"Deals %s damage to shields, despite not being a beam weapon.",soft flux,,,TRUE,,
 ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-Microhammer,tp_microhammer_small,0,,150,800,,570,,75,40,5,6,,,HIGH_EXPLOSIVE,0,,0,2,1,,0,0,0,0,,544,120,1.5,250,,,STRIKE,,,,,Torpedo,Fast,None,,,,250,,,,,
+Microhammer,tp_microhammer_small,0,,150,800,,570,,75,40,2,3,,,HIGH_EXPLOSIVE,0,,0,1,1,,0,0,0,0,,544,120,1.5,250,,,STRIKE,,,,,Torpedo,Fast,None,,,,250,,,,,
 Microhammer Medium,tp_microhammer_medium,0,,150,800,,570,,75,20,6,12,,,HIGH_EXPLOSIVE,0,,0,8,3,0.25,0,0,0,0,,544,120,1.5,250,,,STRIKE,,,,,Torpedo,Fast,None,,,,250,,,,,
 Microhammer Pod (Fighter),tp_microhammer_medium_fighter,0,,150,800,,750,,75,20,0,2,,,HIGH_EXPLOSIVE,0,,0,1,2,0.2,0,0,0,0,,544,120,1.5,250,,,STRIKE,,,,,Torpedo,Fast,None,,,,250,,,,,
 Microhammer Large,tp_microhammer_large,0,,150,800,,570,,75,10,20,80,,,HIGH_EXPLOSIVE,0,,0,7,10,0.12,6,6,0,0,,544,120,1.5,250,,,STRIKE,,,,,Torpedo,Fast,None,,,,250,,,,,
