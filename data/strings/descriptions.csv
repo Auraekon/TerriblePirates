@@ -16,28 +16,12 @@ tp_damper_micro,SHIP_SYSTEM,Very briefly activates an energy field that mitigate
 ,,,,,,,
 ,,,,,,,
 # Beams,,,,,,,
-tp_drake,WEAPON,"A medium-range laser rifle capable of delivering a short-duration laser burst that efficiently penetrates armor.
+tp_drake,WEAPON,"A medium range beam weapon that delivers a short duration beam with good armor penetration. Can be mounted on energy and ballistic mounts.
 
-The humble Late Domain Era mining laser is, in reality, a hyper-advanced, hyper-ruggedized, hyper-economical piece of technology, made so by the needs of the late-era Domain economy and its reliance on asteroid mining. 
+A hack-job weapon named after the pirate lord Francis Drake, who held a short reign of terror in the cycles 60-61 after the Collapse. Despite being a directed energy weapon, its not powered by the ship mounting it, instead firing sacrificial laser shells powered by a chemical laser fuel.",,,,,
+tp_drake_battery,WEAPON,"A medium range beam weapon that delivers a short duration beam with good armor penetration. Can be mounted on energy and ballistic mounts.
 
-Ubiquitous among civilian populations, these mining lasers were designed to be too weak to serve as weapons—not through software lockouts, but through the compactness of the underlying technology. Their small form factor limits how much they can be cooled before the laser is destroyed by its own power input. 
-
-In the years 60–61 after the Collapse, the pirate lord Francis Drake held a short reign of terror with a new hack-job weapon. It used a hacked, small-form-factor mining laser powered by Domain-restricted chemical laser fuel in the form of sacrificial shells as ammunition. His weapon proliferated quickly, and although he was eventually defeated, his name remains immortalized in the colloquial name of the weapon type. In the hundred and fifty years since, the weapon type has remained popular due to its ability to deliver the utility of a beam weapon without requiring an energy weapon mount on a ship.
-
-The production template that produces the modern Drake is itself a hack-job of a mining-probe launcher, heavily modified with the laser-focusing optics of a military-grade hull-boring laser and the cooling systems of a high-impulse-power fusion reactor, capable of holding back the tremendous surge of heat produced when the weapon fires.
-
-The ammunition is a small-form-factor, Domain-era mining laser, hacked down to the least and most stripped-down version possible, then modified to be powered by a canister of Domain-restricted chemical laser fuel. The result is a compact, powerful laser shell.",,,,,
-tp_drake_battery,WEAPON,"A medium-range laser rifle capable of delivering a short-duration laser burst that efficiently penetrates armor.
-
-The humble Late Domain Era mining laser is, in reality, a hyper-advanced, hyper-ruggedized, hyper-economical piece of technology, made so by the needs of the late-era Domain economy and its reliance on asteroid mining. 
-
-Ubiquitous among civilian populations, these mining lasers were designed to be too weak to serve as weapons—not through software lockouts, but through the compactness of the underlying technology. Their small form factor limits how much they can be cooled before the laser is destroyed by its own power input. 
-
-In the years 60–61 after the Collapse, the pirate lord Francis Drake held a short reign of terror with a new hack-job weapon. It used a hacked, small-form-factor mining laser powered by Domain-restricted chemical laser fuel in the form of sacrificial shells as ammunition. His weapon proliferated quickly, and although he was eventually defeated, his name remains immortalized in the colloquial name of the weapon type. In the hundred and fifty years since, the weapon type has remained popular due to its ability to deliver the utility of a beam weapon without requiring an energy weapon mount on a ship.
-
-The production template that produces the modern Drake is itself a hack-job of a mining-probe launcher, heavily modified with the laser-focusing optics of a military-grade hull-boring laser and the cooling systems of a high-impulse-power fusion reactor, capable of holding back the tremendous surge of heat produced when the weapon fires.
-
-The ammunition is a small-form-factor, Domain-era mining laser, hacked down to the least and most stripped-down version possible, then modified to be powered by a canister of Domain-restricted chemical laser fuel. The result is a compact, powerful laser shell.",,,,,
+A hack-job weapon named after the pirate lord Francis Drake, who held a short reign of terror in the cycles 60-61 after the Collapse. Despite being a directed energy weapon, its not powered by the ship mounting it, instead firing sacrificial laser shells powered by a chemical laser fuel.",,,,,
 tp_hullcutter_laser,WEAPON,A laser engineered for cutting apart ships to scrap. It also works against non-condemned ships.,,,,,
 tp_hullcutter_laser_triple,WEAPON,A laser engineered for cutting apart ships to scrap. It also works against non-condemned ships.,,,,,
 tp_mining_charge_launcher,WEAPON,"A mining charge thrower loaded with mining charges. The simplest of technologies, but in a fight a simple solution, especially if brutally powerful, often just works.",,,,,
@@ -66,7 +50,7 @@ tp_blackout_pod,WEAPON,"Super heavy EMP torpedo capable of disabling half a capi
 Sharing much of its engineering heritage with the Reaper torpedo, this weapon carries an AM-driven electromagnetic flux compression warhead in place of a conventional high-yield nuclear device. The additional mass of the discharge assembly and its protective housing comes at considerable expense to the torpedo's acceleration.",,,,,
 tp_chaser,WEAPON,Hyper-agile interceptor pulsed-power energy missile.,,,,,
 tp_sting,WEAPON,Hyper-agile interceptor pulsed-power energy missile.,,,,,
-tp_shorthammer,WEAPON,"Smaller, shorter range Hammer torpedo, essentially.",,,,,
+tp_shorthammer,WEAPON,-,,,,,
 tp_volt_launcher_small,WEAPON,A pulsed-power missile that delivers a destructive surge of electric current on impact.,,,,,
 tp_volt_launcher_medium,WEAPON,A pulsed-power missile that delivers a destructive surge of electric current on impact.,,,,,
 tp_microhammer_small,WEAPON,Smaller Hammer. Calibrated to pierce Enforcer armor comfortably.,,,,,

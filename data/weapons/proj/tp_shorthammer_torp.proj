@@ -7,8 +7,9 @@
 	"center":[2,8],
 	"collisionRadius":9,
 	"collisionClass":"MISSILE_FF",
-	"explosionColor":[255,125,80,255],  # purely visual, will get a white additively blended core on top of this color
-	"explosionRadius":230, # purely visual
+	"explosionColor":[255,74,20,255],  # purely visual, will get a white additively blended core on top of this color
+	"explosionRadius":40, # purely visual
+	#"alwaysAccelerate":true,
 	"explosionSpec":{"duration":0.1f, # not visual
 					 "radius":40,
 					 "coreRadius":26, # full damage within core radius
@@ -46,7 +47,7 @@
 						"type":"SMOKE" # GLOW or SMOKE; additive or regular blend mode
 					},
 				    "width":4.0,
-				    "length":138.0,
+				    "length":61.0,
 				    "angle":180.0},
 	{"id":"ES2",
 					"loc":[-1, 0],
@@ -66,7 +67,7 @@
 						"type":"SMOKE" # GLOW or SMOKE; additive or regular blend mode
 					},
 				    "width":4.0,
-				    "length":4.0,
+				    "length":1.76,
 				    "angle":180.0},	
 	{"id":"ES3",
 					"loc":[-8, 0],
@@ -85,8 +86,8 @@
 						"contrailColor":[225,180,150,0],
 						"type":"SMOKE" # GLOW or SMOKE; additive or regular blend mode
 					},
-				    "width":3.0,
-				    "length":59.0,
+				    "width":6.0,
+				    "length":26.0,
 				    "angle":180.0},
 					]
 }

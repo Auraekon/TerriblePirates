@@ -9,7 +9,7 @@
 	"collisionRadius":8,
 	"collisionClass":"MISSILE_FF",
 	"explosionColor":[255,74,20,255],  # purely visual, will get a white additively blended core on top of this color
-	"explosionRadius":144, # purely visual
+	"explosionRadius":40, # purely visual
 	#"alwaysAccelerate":true,
 	"explosionSpec":{"duration":0.1f, # not visual
 					 "radius":40,

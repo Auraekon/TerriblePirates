@@ -31,7 +31,7 @@
 						"detailedExplosionFlashColorCore":[255,255,255,255],
 						"sound":"tp_mining_charge_explosion"
 	},
-	"armingTime":0.5,
+	"armingTime":0.05,
 	"engineSpec":{"turnAcc":500,
 				  "turnRate":75,
 				  "acc":1500,
