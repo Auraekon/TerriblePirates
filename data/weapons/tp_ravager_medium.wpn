@@ -25,5 +25,5 @@
 				 "blowbackSpread":15.0,
 				 "particleColor":[222,222,222,200]},					 
 	"projectileSpecId":"tp_ravager_rocket",
-	"fireSoundTwo":"breach_fire",
+	"fireSoundTwo":"annihilator_fire",
 }
