@@ -3,7 +3,7 @@
   "name": "Terrible Pirates", #Display Name
   "author": "Auraekon", 
   "utility": false,
-  "version": "1.28.3",
+  "version": "1.29.0",
   "description": "Yarrr!",
   "gameVersion": "0.98.5a-RC7",
   "jars": [ "jars/TerriblePirates.jar" ],
