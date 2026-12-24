@@ -24,10 +24,10 @@
 	"armingTime":0,
 	"noEngineGlowTime":0.2, # time spent without the engine glow being rendered
 	"fadeTime":0.5, # fadeout duration					 
-	"engineSpec":{"turnAcc":120,
-				  "turnRate":30,
-				  "acc":750,
-				  "dec":200},
+	"engineSpec":{"turnAcc":90,
+				  "turnRate":20,
+				  "acc":500,
+				  "dec":132},
 	"engineSlots":[
 	{"id":"ES1",
 					"loc":[-7, 0],
