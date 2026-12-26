@@ -39,6 +39,7 @@ Energy rapid fire weapon,tp_rapid_fire_energy_og,0,,600,350,,30,,12,60,8,,,,ENER
 Heavy Machine Gun (Fighter),tp_heavymg_fighter,2,,1200,550,,40,,3,400,10,,,,KINETIC,15,,0,0.15,1,,0,5,1,15,,1300,,,30,,,"PD,ANTI_FTR,SYSTEM","no_dealer,no_sell ",,,,Point Defense,,,,,,,,,,,
 # Heavy Machine Gun (fighter),tp_heavymg_fighter_backup,2,,1200,550,,40,,3,400,10,75,,,KINETIC,15,,0,0.2,4,0.1,0,5,1,15,,1300,,,30,,,"PD,ANTI_FTR,SYSTEM","no_dealer,no_sell ",,,,Point Defense,,,,,,,,,,,
 LR PD Coilgun,tp_lrpdc,1,,250,550,,27,,10,200,12,,,,FRAGMENTATION,6.75,,,0.06,1,,0,0,0,10,,1000,,,100,,,"PD, ANTI_FTR, NO_TURN_RATE_BOOST_WHEN_IDLE",,,,,Point Defense,,,,,,,,,,,
+Half Chaingun,tp_half_chaingun,1,,1000,450,,75,,3,30,5,,,,HIGH_EXPLOSIVE,60,,0,0.30,1,,0,20,2,10,,800,,,30,,,,"he15, SR, lowtech_bp, midline_bp, merc, ind",,,,Anti Armor,,,,,,,,,,4.5,
 ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 # Missiles,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 Mining Blast Charge Launcher,tp_mining_charge_launcher,1,,1500,1000,,250,,100,30,8,75,,,HIGH_EXPLOSIVE,0,,0,1.5,1,,20,20,0,0,,105,420,4,300,,,"PD,ANTI_FTR",,,,,Point Defense / Anti Fighter,Very Slow,None,,,"Not affected by missile speed, acceleration, and flight time modifiers.",,,,TRUE,,

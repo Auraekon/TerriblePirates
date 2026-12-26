@@ -46,7 +46,7 @@
         50.31
     ],
     "center": [
-        67,
+        67.5,
         44.5
     ],
     "collisionRadius": 65,
@@ -114,8 +114,8 @@
             "arc": 180,
             "id": "WS 001",
             "locations": [
-                10.07,
-                47.1
+                10,
+                47
             ],
             "mount": "TURRET",
             "size": "SMALL",
@@ -126,8 +126,8 @@
             "arc": 180,
             "id": "WS 002",
             "locations": [
-                10.07,
-                -47.53
+                10,
+                -47
             ],
             "mount": "TURRET",
             "size": "SMALL",
@@ -138,8 +138,8 @@
             "arc": 180,
             "id": "WS 003",
             "locations": [
-                27.21,
-                22.95
+                27.07,
+                23.08
             ],
             "mount": "TURRET",
             "size": "SMALL",
@@ -150,8 +150,8 @@
             "arc": 180,
             "id": "WS 004",
             "locations": [
-                27.21,
-                -22.95
+                27.07,
+                -23.08
             ],
             "mount": "TURRET",
             "size": "SMALL",
@@ -162,12 +162,12 @@
             "arc": 360,
             "id": "WS 005",
             "locations": [
-                -6.62,
-                -0.01
+                -6.57,
+                0.02
             ],
             "mount": "TURRET",
             "size": "MEDIUM",
-            "type": "HYBRID"
+            "type": "BALLISTIC"
         },
         {
             "angle": 0,
@@ -175,23 +175,23 @@
             "id": "WS 006",
             "locations": [
                 48.54,
-                13.11
+                13.41
             ],
             "mount": "HARDPOINT",
             "size": "SMALL",
-            "type": "MISSILE"
+            "type": "COMPOSITE"
         },
         {
             "angle": 0,
             "arc": 0,
             "id": "WS 007",
             "locations": [
-                48.54,
-                -13.11
+                48.5,
+                -12.56
             ],
             "mount": "HARDPOINT",
             "size": "SMALL",
-            "type": "MISSILE"
+            "type": "COMPOSITE"
         }
     ],
     "width": 136
