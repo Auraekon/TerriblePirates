@@ -516,7 +516,7 @@
             ],
             "mount": "HARDPOINT",
             "size": "MEDIUM",
-            "type": "MISSILE"
+            "type": "COMPOSITE"
         },
         {
             "angle": 79,
@@ -528,7 +528,7 @@
             ],
             "mount": "HARDPOINT",
             "size": "MEDIUM",
-            "type": "MISSILE"
+            "type": "COMPOSITE"
         },
         {
             "angle": 81,
@@ -540,7 +540,7 @@
             ],
             "mount": "HARDPOINT",
             "size": "MEDIUM",
-            "type": "MISSILE"
+            "type": "COMPOSITE"
         },
         {
             "angle": -81,
@@ -552,7 +552,7 @@
             ],
             "mount": "HARDPOINT",
             "size": "MEDIUM",
-            "type": "MISSILE"
+            "type": "COMPOSITE"
         },
         {
             "angle": -82,
@@ -564,7 +564,7 @@
             ],
             "mount": "HARDPOINT",
             "size": "MEDIUM",
-            "type": "MISSILE"
+            "type": "COMPOSITE"
         },
         {
             "angle": 82,
@@ -576,7 +576,7 @@
             ],
             "mount": "HARDPOINT",
             "size": "MEDIUM",
-            "type": "MISSILE"
+            "type": "COMPOSITE"
         },
         {
             "angle": 120,
@@ -612,7 +612,7 @@
             ],
             "mount": "HARDPOINT",
             "size": "MEDIUM",
-            "type": "MISSILE"
+            "type": "COMPOSITE"
         },
         {
             "angle": 78,
@@ -624,7 +624,7 @@
             ],
             "mount": "HARDPOINT",
             "size": "MEDIUM",
-            "type": "MISSILE"
+            "type": "COMPOSITE"
         }
     ],
     "width": 228

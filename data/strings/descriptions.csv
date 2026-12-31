@@ -6,7 +6,7 @@ tp_hatchet,SHIP,"A heavily armored close-in support drone built around a ship-sc
 tp_charger,SHIP,Description pending further playtesting.,,,,,
 tp_kestrel,SHIP,"An aggressive pirate battlecarrier remade from a Falcon, Kestrel excels at rapidly swooping to point blank range and raining destruction with its wings.",,,,,
 tp_proot,SHIP,Dakkkkaaaaaaa.,,,,,
-tp_reaver,SHIP,"Aggressive, overbuilt frigate.",,,,,
+tp_reaver,SHIP,"Aggressive, overbuilt frigate. teest test",,,,,
 ,,,,,,,
 tp_infernium_burner,SHIP_SYSTEM,Provides a massive boost to forward mobility with a long fade-out period.,,,,,
 tp_ammofeed_fighter,SHIP_SYSTEM,Activates an advanced - but jamming-prone - mechanism for quickly delivering ammo to the ship's ballistic weapon emplacements. The mechanism must be re-calibrated and cooled before it can be used again.,Offensive,Provides a flux cost reduction and a brief boost to the rate of fire of all ballistic weapons.,,"Increases ballistic weapon rate of fire by {{100%}}, and reduces the flux generation of ballistic weapons by {{50%}}.",

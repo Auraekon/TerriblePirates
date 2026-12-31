@@ -1,12 +1,12 @@
 {
   "masterVersionFile": "https://github.com/Auraekon/TerriblePirates/blob/main/terriblepirates.version",
   "modName": "TerriblePirates",
-  "directDownloadURL": "https://github.com/Auraekon/TerriblePirates/releases/download/1.30.3/TerriblePirates.zip",
+  "directDownloadURL": "https://github.com/Auraekon/TerriblePirates/releases/download/1.31.0/TerriblePirates.zip",
   "modVersion":
     {
       "major": 1,
-      "minor": 30,
-      "patch": 3 # Can be a number, character or string (1, 2, a, b, "-RC2", etc)
+      "minor": 31,
+      "patch": 0 # Can be a number, character or string (1, 2, a, b, "-RC2", etc)
     },
   "modThreadId": 0,
 }
